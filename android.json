@@ -1,0 +1,174 @@
+{
+  "format": 1,
+  "revision": 1,
+  "profiles": [
+    {
+      "id": "hosts",
+      "name": "shikich (Билайн, МТС)",
+      "note": "МТС · Москва. Билайн · регион не указан. Есть и отрицательный отзыв.",
+      "args": [
+        "-H:googleapis.com",
+        "-s1",
+        "-r1+s",
+        "-An",
+        "-H:ggpht.com googlevideo.com youtube.com youtu.be ytimg.com",
+        "-o1",
+        "-r-5+se"
+      ],
+      "reports": [
+        {
+          "by": "shikich",
+          "date": "2026-06-09",
+          "url": "https://github.com/dovecoteescapee/ByeDPIAndroid/issues/424#issuecomment-4659837554"
+        },
+        {
+          "by": "becket1337",
+          "date": "2026-06-10",
+          "url": "https://github.com/dovecoteescapee/ByeDPIAndroid/issues/424#issuecomment-4670440269"
+        },
+        {
+          "by": "Dec0ld",
+          "date": "2026-06-15",
+          "url": "https://github.com/dovecoteescapee/ByeDPIAndroid/issues/424#issuecomment-4709818851"
+        },
+        {
+          "by": "Dec0ld",
+          "date": "2026-09-19",
+          "url": "https://github.com/dovecoteescapee/ByeDPIAndroid/issues/424#issuecomment-5744078158"
+        },
+        {
+          "by": "dimka40185",
+          "date": "2026-06-10",
+          "url": "https://github.com/dovecoteescapee/ByeDPIAndroid/issues/424#issuecomment-4666458654"
+        }
+      ]
+    },
+    {
+      "id": "split",
+      "name": "btpycax / project00-hub (Т2, Ростелеком, МегаФон)",
+      "note": "Т2 и Ростелеком · Новгородская область. МегаФон · Ленинградская область. На Т2 в Иркутской области видео не загрузилось.",
+      "args": [
+        "-d1",
+        "-d3+s",
+        "-s6+s",
+        "-d9+s",
+        "-s12+s",
+        "-d15+s",
+        "-s20+s",
+        "-d25+s",
+        "-s30+s",
+        "-d35+s",
+        "-r1+s",
+        "-S",
+        "-a1",
+        "-As",
+        "-d1",
+        "-d3+s",
+        "-s6+s",
+        "-d9+s",
+        "-s12+s",
+        "-d15+s",
+        "-s20+s",
+        "-d25+s",
+        "-s30+s",
+        "-d35+s",
+        "-S",
+        "-a1"
+      ],
+      "reports": [
+        {
+          "by": "btpycax",
+          "date": "2026-06-01",
+          "url": "https://github.com/hufrea/byedpi/issues/291#issuecomment-4595384026"
+        },
+        {
+          "by": "project00-hub",
+          "date": "2026-10-20",
+          "url": "https://github.com/dovecoteescapee/ByeDPIAndroid/issues/439#issuecomment-6287509346"
+        },
+        {
+          "by": "raku6ka",
+          "date": "2026-06-06",
+          "url": "https://github.com/hufrea/byedpi/issues/291#issuecomment-4638515957"
+        },
+        {
+          "by": "Rus1k-1991",
+          "date": "2026-10-21",
+          "url": "https://github.com/dovecoteescapee/ByeDPIAndroid/issues/441#issuecomment-6320013803"
+        }
+      ]
+    },
+    {
+      "id": "groups",
+      "name": "project00-hub №2 (МегаФон)",
+      "note": "Ленинградская область. Обычные видео работали, Shorts нестабильны. Есть отрицательный отзыв.",
+      "args": [
+        "-Ku",
+        "-a1",
+        "-An",
+        "-d1",
+        "-s0+s",
+        "-d3+s",
+        "-s6+s",
+        "-d9+s",
+        "-s12+s",
+        "-d15+s",
+        "-s20+s",
+        "-d25+s",
+        "-s30+s",
+        "-d35+s",
+        "-At,r,s",
+        "-s1",
+        "-q1",
+        "-At,r,s",
+        "-s5",
+        "-o25000+s",
+        "-At,r,s",
+        "-o1",
+        "-d1",
+        "-r1+s",
+        "-t10",
+        "-b1500",
+        "-s0+s",
+        "-d3+s",
+        "-At,r,s",
+        "-f-1",
+        "-r1+s",
+        "-At,r,s",
+        "-s1",
+        "-o1+s",
+        "-s-1"
+      ],
+      "reports": [
+        {
+          "by": "project00-hub",
+          "date": "2026-10-20",
+          "url": "https://github.com/dovecoteescapee/ByeDPIAndroid/issues/439#issuecomment-6287509346"
+        },
+        {
+          "by": "Rus1k-1991",
+          "date": "2026-10-21",
+          "url": "https://github.com/dovecoteescapee/ByeDPIAndroid/issues/441#issuecomment-6320013803"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "name": "fapzeg (МегаФон)",
+      "note": "Регион не указан. Автор также менял DNS. Приложение оставляет системный DNS.",
+      "args": [
+        "-q1+s",
+        "-s25+s",
+        "-o5+s",
+        "-As"
+      ],
+      "reports": [
+        {
+          "by": "fapzeg",
+          "date": "2026-10-21",
+          "url": "https://github.com/dovecoteescapee/ByeDPIAndroid/issues/441#issuecomment-6317984494"
+        }
+      ]
+    }
+  ]
+}
