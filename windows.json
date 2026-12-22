@@ -1,0 +1,103 @@
+{
+  "format": "mimodpi-windows-v1",
+  "platform": "windows",
+  "revision": 1,
+  "profiles": [
+    {
+      "id": "general (ALT)",
+      "group": "ordinary"
+    },
+    {
+      "id": "general (ALT10)",
+      "group": "ordinary"
+    },
+    {
+      "id": "general (ALT11)",
+      "group": "ordinary"
+    },
+    {
+      "id": "general (ALT12)",
+      "group": "ordinary"
+    },
+    {
+      "id": "general (ALT13)",
+      "group": "ordinary"
+    },
+    {
+      "id": "general (ALT14)",
+      "group": "ordinary"
+    },
+    {
+      "id": "general (ALT2)",
+      "group": "ordinary"
+    },
+    {
+      "id": "general (ALT3)",
+      "group": "ordinary"
+    },
+    {
+      "id": "general (ALT4)",
+      "group": "ordinary"
+    },
+    {
+      "id": "general (ALT5)",
+      "group": "ordinary"
+    },
+    {
+      "id": "general (ALT6)",
+      "group": "ordinary"
+    },
+    {
+      "id": "general (ALT7)",
+      "group": "ordinary"
+    },
+    {
+      "id": "general (ALT8)",
+      "group": "ordinary"
+    },
+    {
+      "id": "general (ALT9)",
+      "group": "ordinary"
+    },
+    {
+      "id": "general (EXP)",
+      "group": "ordinary"
+    },
+    {
+      "id": "general (FAKE TLS AUTO ALT)",
+      "group": "ordinary"
+    },
+    {
+      "id": "general (FAKE TLS AUTO ALT2)",
+      "group": "ordinary"
+    },
+    {
+      "id": "general (FAKE TLS AUTO ALT3)",
+      "group": "ordinary"
+    },
+    {
+      "id": "general (FAKE TLS AUTO ALT4)",
+      "group": "ordinary"
+    },
+    {
+      "id": "general (FAKE TLS AUTO)",
+      "group": "ordinary"
+    },
+    {
+      "id": "general (SIMPLE FAKE ALT)",
+      "group": "ordinary"
+    },
+    {
+      "id": "general (SIMPLE FAKE ALT2)",
+      "group": "ordinary"
+    },
+    {
+      "id": "general (SIMPLE FAKE)",
+      "group": "ordinary"
+    },
+    {
+      "id": "general",
+      "group": "ordinary"
+    }
+  ]
+}
